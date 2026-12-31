@@ -1,0 +1,82 @@
+name: Launch AeroNotch
+
+on:
+  schedule:
+    - cron: "47,57 17 31 12 *"
+    - cron: "7,17,27,37,47,57 18 31 12 *"
+    - cron: "7,22,37,52 19-23 31 12 *"
+  workflow_dispatch:
+    inputs:
+      now:
+        description: "Tick this only to publish right now. Leave it off to just check."
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: launch
+  cancel-in-progress: false
+
+jobs:
+  launch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check, wait for midnight, publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NOW: ${{ inputs.now }}
+          EVENT: ${{ github.event_name }}
+          TAG: "27.0"
+          START: "1798741800"
+        run: |
+          set -euo pipefail
+          say() { echo "$1"; echo "$1" >> "$GITHUB_STEP_SUMMARY"; }
+          if [ -f live.json ]; then say "AeroNotch is already out. Nothing to do."; exit 0; fi
+
+          problems=0
+          need() { say "MISSING: $1"; problems=1; }
+          seen=$(gh repo view "$REPO" --json visibility --jq .visibility)
+          [ "$seen" = "PUBLIC" ] || need "the AeroNotch page on GitHub is still private. Make it public."
+          if info=$(gh release view "$TAG" --repo "$REPO" --json isDraft,assets 2>/dev/null); then
+            for file in AeroNotch.dmg AeroNotch-27.0.zip; do
+              echo "$info" | jq -e --arg f "$file" '.assets | any(.name == $f and .size > 1000000)' > /dev/null || need "$file in the release draft"
+            done
+          else
+            need "a release draft with the tag $TAG"
+          fi
+          [ -f launch/README.md ] || need "launch/README.md"
+          if [ "$problems" = 1 ]; then say "Not ready, so nothing was published."; exit 1; fi
+          say "Everything is ready."
+
+          left=$(( START - $(date +%s) ))
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if [ "$NOW" != "true" ]; then say "This was only a check. AeroNotch goes out by itself at midnight on 1 January, India time."; exit 0; fi
+          else
+            if [ "$left" -gt 5400 ]; then say "Too early."; exit 0; fi
+            if [ "$left" -gt 0 ]; then echo "Waiting $left seconds for midnight"; sleep "$left"; fi
+          fi
+
+          if [ "$(gh release view "$TAG" --repo "$REPO" --json isDraft --jq .isDraft)" = "true" ]; then
+            gh release edit "$TAG" --repo "$REPO" --draft=false --latest
+          fi
+          ok=0
+          for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            if curl -sfIL -o /dev/null "https://github.com/$REPO/releases/latest/download/AeroNotch.dmg"; then ok=1; break; fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { say "The release is out, but the download doesn't answer yet. The next run tries again."; exit 1; }
+
+          cp launch/README.md README.md
+          echo '{"out": true, "version": "27.0"}' > live.json
+          git config user.name "Frost"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md live.json
+          git commit -m "AeroNotch 27 is out"
+          git pull --rebase --autostash
+          git push
+          say "AeroNotch 27 is out!"
