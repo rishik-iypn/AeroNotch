@@ -73,18 +73,18 @@ You don't need another window, another Dock icon or another tab. It's already at
 
 ## Highlights
 
-| | |
-|---|---|
-| 🎵 **Now Playing** | Controls, artwork, timed lyrics and what's playing next |
-| 💬 **Messages** | Read and answer iMessages without leaving your app |
-| 🧊 **Frost** | Find an app or file, ask a question, or get something done |
-| ⏱️ **Timers and stopwatch** | Always in sight, never in the way |
-| 📂 **Shelf** | Drop files on the notch and drag them out later |
-| 📞 **FaceTime** | Answer, mute and hang up from the island |
-| 🔒 **Lock Screen** | A music player, widgets and lyrics |
-| ❤️ **Mac Health** | One score for battery, storage and heat |
-| 🔘 **Action Button** | Turn a key you never use into a shortcut |
-| 🤖 **AI agents** | See when your agent is working, waiting or done |
+| | | |
+|---|---|---|
+| <img src="images/icons/now-playing.webp" width="40" align="center" alt=""> | **Now Playing** | Controls, artwork, timed lyrics and what's playing next |
+| <img src="images/icons/messages.webp" width="40" align="center" alt=""> | **Messages** | Read and answer iMessages without leaving your app |
+| <img src="images/icons/frost.webp" width="40" align="center" alt=""> | **Frost** | Find an app or file, ask a question, or get something done |
+| <img src="images/icons/timers.webp" width="40" align="center" alt=""> | **Timers and stopwatch** | Always in sight, never in the way |
+| <img src="images/icons/shelf.webp" width="40" align="center" alt=""> | **Shelf** | Drop files on the notch and drag them out later |
+| <img src="images/icons/calls.webp" width="40" align="center" alt=""> | **FaceTime** | Answer, mute and hang up from the island |
+| <img src="images/icons/lock-screen.webp" width="40" align="center" alt=""> | **Lock Screen** | A music player, widgets and lyrics |
+| <img src="images/icons/your-mac.webp" width="40" align="center" alt=""> | **Mac Health** | One score for battery, storage and heat |
+| <img src="images/icons/action-button.webp" width="40" align="center" alt=""> | **Action Button** | Turn a key you never use into a shortcut |
+| <img src="images/icons/ai-agents.webp" width="40" align="center" alt=""> | **AI agents** | See when your agent is working, waiting or done |
 
 ---
 
@@ -120,7 +120,7 @@ Every feature is called a **flake**, and every flake has its own switch in setti
 
 <p align="center"><img src="images/lyrics.webp" width="720" alt="Lyrics next to the artwork on the Lock Screen"></p>
 
-**Now Playing**
+<img src="images/icons/now-playing.webp" width="28" align="center" alt="">&nbsp; **Now Playing**
 - Works with Apple Music and Spotify
 - Play, pause, skip, move through the song and change the volume
 - Choose which speaker or headphones to use
@@ -128,19 +128,19 @@ Every feature is called a **flake**, and every flake has its own switch in setti
 - Little bars that can move with the real beat
 - An outline in the colour of the album art
 
-**Lyrics**
+<img src="images/icons/lyrics.webp" width="28" align="center" alt="">&nbsp; **Lyrics**
 - Timed lyrics that light up line by line
 - In the player and on the Lock Screen
 - Not every song has them, because they come from a public lyrics library
 
-**What's This Song?**
+<img src="images/icons/find-song.webp" width="28" align="center" alt="">&nbsp; **What's This Song?**
 - AeroNotch listens for a few seconds and tells you what's playing around you
 
 ### Messages and calls
 
 <p align="center"><img src="images/message.webp" width="720" alt="A chat with Sam in the island, with a box to reply"></p>
 
-**Messages** *(off until you turn it on)*
+<img src="images/icons/messages.webp" width="28" align="center" alt="">&nbsp; **Messages** *(off until you turn it on)*
 - New iMessages come out of the notch as a small banner
 - Click it to open the chat, scroll back through older messages and reply
 - Drag or paste pictures, videos and files into your reply
@@ -150,52 +150,52 @@ Every feature is called a **flake**, and every flake has its own switch in setti
 - If a message doesn't go through, you see it right away
 - On the Lock Screen you only see who wrote, never what they wrote
 
-**FaceTime**
+<img src="images/icons/calls.webp" width="28" align="center" alt="">&nbsp; **FaceTime**
 - See who's calling, with their photo
 - Answer, mute and hang up without leaving your app
 
-**Mic and camera**
+<img src="images/icons/mic-and-camera.webp" width="28" align="center" alt="">&nbsp; **Mic and camera**
 - See which app is using your microphone or camera
 
 ### Time
 
 <p align="center"><img src="images/timer.webp" width="720" alt="A timer counting down in the island"></p>
 
-**Timer**
+<img src="images/icons/timers.webp" width="28" align="center" alt="">&nbsp; **Timer**
 - Drag a ruler to set it, or pick a quick time from the menu
 - It counts down in the island while you work
 
-**Stopwatch**
+<img src="images/icons/stopwatch.webp" width="28" align="center" alt="">&nbsp; **Stopwatch**
 - A dial with 60 ticks
 - Laps, with the fastest in green and the slowest in red
 
-**World Clock**
+<img src="images/icons/world-clock.webp" width="28" align="center" alt="">&nbsp; **World Clock**
 - Times in the cities you care about, in the island and on the Lock Screen
 
-**Calendar**
+<img src="images/icons/calendar.webp" width="28" align="center" alt="">&nbsp; **Calendar**
 - Your next event counts down in the island
 - A Join button for online meetings
 
-**Eye Breaks**
+<img src="images/icons/eye-breaks.webp" width="28" align="center" alt="">&nbsp; **Eye Breaks**
 - The 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds
 
 ### Files
 
 <p align="center"><img src="images/shelf.webp" width="720" alt="Nine files waiting on the Shelf, with AirDrop, Convert and Zip"></p>
 
-**Shelf**
+<img src="images/icons/shelf.webp" width="28" align="center" alt="">&nbsp; **Shelf**
 - Drop files on the notch, carry on, and drag them out when you need them
 - AirDrop everything, or compress it into one zip
 - Drop a picture or video and AeroNotch can offer to change its format
 
-**Downloads and AirDrop**
+<img src="images/icons/downloads.webp" width="28" align="center" alt="">&nbsp; **Downloads and AirDrop**
 - See how far a Safari download or an AirDrop is, with a tick when it's done
 
-**Clipboard**
+<img src="images/icons/clipboard.webp" width="28" align="center" alt="">&nbsp; **Clipboard**
 - Your recent copies in one place
 - Click one to copy it again, and pin the ones you use a lot
 
-**Voice Memos**
+<img src="images/icons/voice-memos.webp" width="28" align="center" alt="">&nbsp; **Voice Memos**
 - Record from anywhere, with a live transcript
 - Saved in your Music folder, under AeroNotch Voice Memos
 
@@ -203,26 +203,26 @@ Every feature is called a **flake**, and every flake has its own switch in setti
 
 <p align="center"><img src="images/mac-health.webp" width="720" alt="Mac Health in the island with a score of 90"></p>
 
-**Mac Health**
+<img src="images/icons/your-mac.webp" width="28" align="center" alt="">&nbsp; **Mac Health**
 - One score out of 100, from your battery, SSD, free space and heat
 - Tips to look after your Mac
 - Charge cycles, SSD writes, temperatures and the age of your Mac
 
-**System Stats**
+<img src="images/icons/system-stats.webp" width="28" align="center" alt="">&nbsp; **System Stats**
 - Live processor and memory use, with small graphs
 
-**Battery**
+<img src="images/icons/battery.webp" width="28" align="center" alt="">&nbsp; **Battery**
 - Alerts for charging, low battery and fully charged
 - Low Power Mode in one click
 
-**Volume and brightness**
+<img src="images/icons/sound-and-display.webp" width="28" align="center" alt="">&nbsp; **Volume and brightness**
 - Slim bars in the island instead of the big macOS ones
 
-**Headphones**
+<img src="images/icons/airpods.webp" width="28" align="center" alt="">&nbsp; **Headphones**
 - AirPods appear with their battery when they connect, and you can switch Noise Cancellation, Transparency and Adaptive
 - Nothing and CMF buds show both buds, the case and noise control
 
-**The small things**
+<img src="images/icons/keyboard.webp" width="28" align="center" alt="">&nbsp; **The small things**
 - Caps Lock and keyboard language
 - Focus turning on or off
 - Losing the internet, and getting it back
@@ -236,18 +236,18 @@ Every feature is called a **flake**, and every flake has its own switch in setti
 
 <p align="center"><img src="images/ai-agents.webp" width="720" alt="An AI agent working on a penguin game in the island"></p>
 
-**AI agents**
+<img src="images/icons/ai-agents.webp" width="28" align="center" alt="">&nbsp; **AI agents**
 - Connect Claude Code, Codex or OpenClaw once in settings. They have to run on your Mac, so chats in the Claude or ChatGPT app don't show up
 - Codex only says when it's done. With the others, follow each step, like "Ran a command" or "Edited README.md"
 - See when they're working, when they need you and when they're done
 
-**Connected apps**
+<img src="images/icons/apps.webp" width="28" align="center" alt="">&nbsp; **Connected apps**
 - Apps like OBS, Xcode, Time Machine and Zoom can show their progress in the island
 
-**Screen recording**
+<img src="images/icons/recording.webp" width="28" align="center" alt="">&nbsp; **Screen recording**
 - A red dot and a timer while you record, with a Stop button
 
-**Weather**
+<img src="images/icons/weather.webp" width="28" align="center" alt="">&nbsp; **Weather**
 - Today's weather with an hourly forecast
 - A heads-up before it rains
 
@@ -294,15 +294,15 @@ Frost can do things for you too, such as starting a timer, adding a reminder or 
 
 **Mac Control** is off until you turn it on. Then Frost can do more, and you choose what. Everything has its own switch:
 
-| Group | For example |
-|---|---|
-| **Basics** | Click, type, scroll, swipe between desktops, arrange windows, take screenshots, lock your Mac |
-| **Controls** | Sound, display, Wi-Fi, Bluetooth, music, timers, noise control |
-| **Finding** | Files, summaries, places in Maps, your devices, Shortcuts |
-| **In the notch** | Show Mac Health, the weather, your clipboard or lyrics, convert pictures and videos |
-| **Constructive** | Open apps and websites, make folders and files, rename files |
-| **People** | Start a FaceTime call, write a draft |
-| **Destructive** | Quit apps, move files to the Trash, eject disks, restart |
+| | Group | For example |
+|---|---|---|
+| <img src="images/icons/click.webp" width="36" align="center" alt=""> | **Basics** | Click, type, scroll, swipe between desktops, arrange windows, take screenshots, lock your Mac |
+| <img src="images/icons/wi-fi.webp" width="36" align="center" alt=""> | **Controls** | Sound, display, Wi-Fi, Bluetooth, music, timers, noise control |
+| <img src="images/icons/find-files.webp" width="36" align="center" alt=""> | **Finding** | Files, summaries, places in Maps, your devices, Shortcuts |
+| <img src="images/icons/menu-bar.webp" width="36" align="center" alt=""> | **In the notch** | Show Mac Health, the weather, your clipboard or lyrics, convert pictures and videos |
+| <img src="images/icons/make-folders.webp" width="36" align="center" alt=""> | **Constructive** | Open apps and websites, make folders and files, rename files |
+| <img src="images/icons/contacts.webp" width="36" align="center" alt=""> | **People** | Start a FaceTime call, write a draft |
+| <img src="images/icons/trash-files.webp" width="36" align="center" alt=""> | **Destructive** | Quit apps, move files to the Trash, eject disks, restart |
 
 You stay in charge:
 
@@ -343,9 +343,9 @@ Click the small Frost in your menu bar and you get everything as tiles:
 
 | | | |
 |---|---|---|
-| Timer | Stopwatch | Voice Memo |
-| Shelf | Action Button | Keep Awake |
-| Mac Health | Weather | Settings |
+| <img src="images/icons/timers.webp" width="28" align="center" alt="">&nbsp; Timer | <img src="images/icons/stopwatch.webp" width="28" align="center" alt="">&nbsp; Stopwatch | <img src="images/icons/voice-memos.webp" width="28" align="center" alt="">&nbsp; Voice Memo |
+| <img src="images/icons/shelf.webp" width="28" align="center" alt="">&nbsp; Shelf | <img src="images/icons/action-button.webp" width="28" align="center" alt="">&nbsp; Action Button | <img src="images/icons/keep-awake.webp" width="28" align="center" alt="">&nbsp; Keep Awake |
+| <img src="images/icons/your-mac.webp" width="28" align="center" alt="">&nbsp; Mac Health | <img src="images/icons/weather.webp" width="28" align="center" alt="">&nbsp; Weather | <img src="images/icons/general.webp" width="28" align="center" alt="">&nbsp; Settings |
 
 The big **aero** tile at the top turns AeroNotch on or off. The one beside it opens Search or Ask.
 
@@ -441,20 +441,20 @@ macOS asks you before an app can use certain things. AeroNotch has one page that
 
 **You don't need to allow everything.** If you leave one off, only that feature won't work.
 
-| Permission | What it's for |
-|---|---|
-| **Accessibility** | The clock island, calls, volume and brightness keys, Hold to Quit, Mac Control, and tapbacks, edit and unsend |
-| **Full Disk Access** | Showing new messages and Focus changes |
-| **Contacts** | Names and photos in messages and calls |
-| **Calendar and Reminders** | Your next event, and adding things when you ask Frost |
-| **Microphone and Speech** | Voice memos and talking to Frost |
-| **Camera** | A preview of yourself in video calls |
-| **Location** | The weather where you are |
-| **Bluetooth** | Headphones and their battery |
-| **Local network** | Speakers and apps near you that can show up in the notch |
-| **Automation** | Controlling Music and Spotify, and sending your replies |
-| **System audio** | Letting the music bars move with the real beat. Nothing is recorded |
-| **Screen Recording** | Showing your wallpaper behind the Lock Screen icons, and Mac Control |
+| | Permission | What it's for |
+|---|---|---|
+| <img src="images/icons/accessibility.webp" width="32" align="center" alt=""> | **Accessibility** | The clock island, calls, volume and brightness keys, Hold to Quit, Mac Control, and tapbacks, edit and unsend |
+| <img src="images/icons/full-disk-access.webp" width="32" align="center" alt=""> | **Full Disk Access** | Showing new messages and Focus changes |
+| <img src="images/icons/contacts.webp" width="32" align="center" alt=""> | **Contacts** | Names and photos in messages and calls |
+| <img src="images/icons/calendars.webp" width="32" align="center" alt=""> | **Calendar and Reminders** | Your next event, and adding things when you ask Frost |
+| <img src="images/icons/microphone.webp" width="32" align="center" alt=""> | **Microphone and Speech** | Voice memos and talking to Frost |
+| <img src="images/icons/camera.webp" width="32" align="center" alt=""> | **Camera** | A preview of yourself in video calls |
+| <img src="images/icons/location.webp" width="32" align="center" alt=""> | **Location** | The weather where you are |
+| <img src="images/icons/bluetooth.webp" width="32" align="center" alt=""> | **Bluetooth** | Headphones and their battery |
+| <img src="images/icons/internet.webp" width="32" align="center" alt=""> | **Local network** | Speakers and apps near you that can show up in the notch |
+| <img src="images/icons/automations.webp" width="32" align="center" alt=""> | **Automation** | Controlling Music and Spotify, and sending your replies |
+| <img src="images/icons/sound-and-display.webp" width="32" align="center" alt=""> | **System audio** | Letting the music bars move with the real beat. Nothing is recorded |
+| <img src="images/icons/screen-recording.webp" width="32" align="center" alt=""> | **Screen Recording** | Showing your wallpaper behind the Lock Screen icons, and Mac Control |
 
 ---
 
