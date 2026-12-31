@@ -11,7 +11,7 @@ music, messages, timers, files, calls, and an icy little helper called Frost.
 
 **No notch? It grows out of your menu bar clock instead.**
 
-*Coming 1 January 2027.*
+[**Download AeroNotch**](https://github.com/rishik-iypn/AeroNotch/releases/latest/download/AeroNotch.dmg)
 
 <img src="images/music.webp" width="820" alt="A song playing in the island, with a play button and a timeline">
 
@@ -401,9 +401,6 @@ Some features need more:
 
 ## Installing
 
-> [!NOTE]
-> AeroNotch isn't out yet. These steps are for launch day.
-
 1. Go to **Releases** on this page and download `AeroNotch.dmg`.
 2. Open it and drag **AeroNotch** into **Applications**.
 3. Open AeroNotch from Applications.
@@ -619,7 +616,7 @@ No, only with Apple's Messages app.
 Not what they say. macOS doesn't let apps read each other's notifications. On the Lock Screen, AeroNotch can show the name of an app in your Dock when it gets a red number. That's off until you turn it on.
 
 **Is it in the App Store?**
-No. You'll be able to download it here.
+No. You can download it here.
 
 **Is it open source?**
 No. This page is for downloads, news and bug reports.
